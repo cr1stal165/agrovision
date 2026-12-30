@@ -1,0 +1,2 @@
+# Build tools used on Windows to create the distributable application.
+pyinstaller>=6.11,<7
